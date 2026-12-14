@@ -5,7 +5,7 @@ import About from "./pages/About";
 import Contact from "./pages/Contact";
 import Shop from "./pages/Shop";
 import Cart from "./pages/Cart";
-import ChristmasAnimations from "./components/ChristmasAnimations";
+
 
 function App() {
   return (

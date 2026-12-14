@@ -10,7 +10,7 @@ import Cart from "./pages/Cart";
 function App() {
   return (
     <>
-      <ChristmasAnimations />
+      
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/shop" element={<Shop />} />

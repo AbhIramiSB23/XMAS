@@ -1370,6 +1370,11 @@
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
   }
+
+  .christmas-snow,
+  .christmas-lights {
+    display: none;
+  }
 }
 
 @keyframes rise-in {
@@ -1474,5 +1479,36 @@
   to {
     filter: brightness(1) saturate(1);
     transform: scale(1);
+  }
+}
+
+@keyframes bulb-twinkle {
+  0%,
+  100% {
+    opacity: 0.48;
+    filter: brightness(0.72);
+    transform: scaleY(0.82) rotate(-3deg);
+  }
+
+  50% {
+    opacity: 1;
+    filter: brightness(1.25);
+    transform: scaleY(1.08) rotate(3deg);
+  }
+}
+
+@keyframes snow-fall {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, -20px, 0) rotate(0deg);
+  }
+
+  10% {
+    opacity: 0.78;
+  }
+
+  100% {
+    opacity: 0.12;
+    transform: translate3d(var(--snow-drift), 105vh, 0) rotate(540deg);
   }
 }
